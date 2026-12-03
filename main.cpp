@@ -1,13 +1,6 @@
 #include <string>
 #include <vector>
 
-void integer_power() {
-    int base = 2, exp = 8;
-    int power = 1;
-    for (int i = 0; i < exp; ++i) power *= base;
-    (void)power;
-}
-
 void cube_value() {
     int x = 7;
     int cube = x * x * x;
@@ -23,18 +16,17 @@ void sum_odds() {
 }
 
 extern "C" int hidden_kite();
-extern "C" void placid_bridge();
-extern "C" void calm_fjord();
-extern "C" void clever_prism();
-extern "C" void serene_grove();
+extern "C" void vivid_meadow();
+extern "C" void hidden_lantern();
+extern "C" void swift_cove();
+extern "C" void placid_compass();
 
 int main() {
-    integer_power();
     cube_value();
     sum_odds();
-    placid_bridge();
-    calm_fjord();
-    clever_prism();
-    serene_grove();
+    vivid_meadow();
+    hidden_lantern();
+    swift_cove();
+    placid_compass();
     return hidden_kite();
 }
